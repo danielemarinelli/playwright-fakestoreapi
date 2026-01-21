@@ -1,0 +1,25 @@
+{
+  "name": "fakestoreapi",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "post": "playwright test --grep @POST",
+    "get": "playwright test --grep @GET",
+    "schema": "playwright test --grep @SCHEMA",
+    "all": "playwright test --grep @MASTER"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9",
+    "ajv": "^8.17.1",
+    "playwright": "^1.57.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "luxon": "^3.7.2"
+  }
+}
